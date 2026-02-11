@@ -1,0 +1,43 @@
+.cart-container {
+  padding: 20px;
+  background: #f8fafc;
+}
+
+.cart-card {
+  display: flex;
+  gap: 15px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: white;
+}
+
+.cart-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.cart-info h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.cart-info p {
+  margin: 3px 0;
+}
+
+.cart-info button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.total {
+  margin-top: 20px;
+  font-weight: bold;
+}
